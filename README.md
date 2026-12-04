@@ -10,7 +10,7 @@
 [![Reddit: Hans5958_]](https://reddit.com/u/Hans5958_) 
 [![Lemmy: Hans5958@lemmy.world]](https://lemmy.world/u/Hans5958) 
 
-FYI: It is **16:xx** (**4pm**) in Jakarta. :sunny:  <img src="https://img.shields.io/badge/dynamic/json?label=time&query=time&url=https%3A%2F%2Fwww.timeapi.io%2Fapi%2FTime%2Fcurrent%2Fzone%3FtimeZone%3DAsia%2FJakarta&style=flat-square" align="right">  
+FYI: It is **14:xx** (**2pm**) in Jakarta. :sunny:  <img src="https://img.shields.io/badge/dynamic/json?label=time&query=time&url=https%3A%2F%2Fwww.timeapi.io%2Fapi%2FTime%2Fcurrent%2Fzone%3FtimeZone%3DAsia%2FJakarta&style=flat-square" align="right">  
 *I'm online, doing stuff, and is able to respond to inquiries.* <img src="https://img.shields.io/badge/dynamic/json?label=date&query=date&url=https%3A%2F%2Fwww.timeapi.io%2Fapi%2FTime%2Fcurrent%2Fzone%3FtimeZone%3DAsia%2FJakarta&style=flat-square" align="right">
 
 <details><summary><a href=https://hans5958.id/#about>Read about me:</a></summary>
@@ -27,6 +27,7 @@ FYI: It is **16:xx** (**4pm**) in Jakarta. :sunny:  <img src="https://img.shield
 
 ### Last ten commits
 
+- [`a8fe00b`](https://github.com/Hans5958/vocadb/commit/a8fe00b5f1d596a3442d9528b076388807c7eb36) Update default background credit for Snow Miku theme ([Hans5958/vocadb](https://github.com/Hans5958/vocadb), [patch-1](https://github.com/Hans5958/vocadb/tree/patch-1))
 - [`a2b5415`](https://github.com/Hans5958/mini-htmls/commit/a2b541587eec0b22244b19f0002ea07fdb95b0f5) TextureAtlas Extractor: Multiple changes (18/11/2026) ([Hans5958/mini-htmls](https://github.com/Hans5958/mini-htmls), [master](https://github.com/Hans5958/mini-htmls/tree/master))
 - [`aa3cd44`](https://github.com/Hans5958/mini-htmls/commit/aa3cd44de10e1e494ef1cac93bf723a49d7fb6eb) Update domain etc on config and README ([Hans5958/mini-htmls](https://github.com/Hans5958/mini-htmls), [master](https://github.com/Hans5958/mini-htmls/tree/master))
 - [`99c6df8`](https://github.com/Hans5958/vocadb/commit/99c6df8148fdc1451c83d4fa36eeef1d3246f799) Update Bilibili tests with live URLs ([Hans5958/vocadb](https://github.com/Hans5958/vocadb), [bilibili-matcher-lang](https://github.com/Hans5958/vocadb/tree/bilibili-matcher-lang))
@@ -37,6 +38,7 @@ FYI: It is **16:xx** (**4pm**) in Jakarta. :sunny:  <img src="https://img.shield
 
 ### Last ten events
 
+- Merged pull request [#2228](https://github.com/VocaDB/vocadb/issues/2228) on [VocaDB/vocadb](https://github.com/VocaDB/vocadb) (2026-12-04T00:20:41Z)
 - Opened pull request [#2228](https://github.com/VocaDB/vocadb/issues/2228) on [VocaDB/vocadb](https://github.com/VocaDB/vocadb) (2026-12-02T15:56:27Z)
 - Merged pull request [#2211](https://github.com/VocaDB/vocadb/issues/2211) on [VocaDB/vocadb](https://github.com/VocaDB/vocadb) (2026-12-01T20:05:04Z)
 - Created comment on issue/PR [#46](https://github.com/Hans5958/mini-htmls/issues/46) on [Hans5958/mini-htmls](https://github.com/Hans5958/mini-htmls) (2026-11-27T11:31:35Z)
@@ -46,7 +48,6 @@ FYI: It is **16:xx** (**4pm**) in Jakarta. :sunny:  <img src="https://img.shield
 - Created comment on issue/PR [#45](https://github.com/Hans5958/mini-htmls/issues/45) on [Hans5958/mini-htmls](https://github.com/Hans5958/mini-htmls) (2026-11-18T11:03:49Z)
 - Created comment on issue/PR [#45](https://github.com/Hans5958/mini-htmls/issues/45) on [Hans5958/mini-htmls](https://github.com/Hans5958/mini-htmls) (2026-11-16T22:51:33Z)
 - Deleted branch `feat/538-entry-type-tag-search` on [Hans5958/vocadb](https://github.com/Hans5958/vocadb) (2026-11-08T03:28:06Z)
-- Deleted branch `dependabot/npm_and_yarn/VocaDbWeb/multi-75e6bc5210` on [Hans5958/vocadb](https://github.com/Hans5958/vocadb) (2026-11-08T03:27:20Z)
 
 ### Activity graph (beta)
 
@@ -54,53 +55,53 @@ FYI: It is **16:xx** (**4pm**) in Jakarta. :sunny:  <img src="https://img.shield
 
 ```
                                                                                  
-    ▄                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                                                                            
-    █                              █                                             
-▄   █                          ▄   █  ▄                       █            ▄  ▄  
+▄                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                                                                                
+█                               █                                                
+█                          ▄    █ ▄                        █            ▄  █   ▄ 
 ├───────────────────┼───────────────────┼───────────────────┼───────────────────┤
-06/11/2026          13/11/2026          20/11/2026          26/11/2026          Now
-17:11               09:11               01:11               17:11               
+08/11/2026          14/11/2026          21/11/2026          27/11/2026          Now
+03:11               16:11               05:11               18:11               
 ```
 
 ### lowlighter/metrics (beta)
@@ -109,7 +110,7 @@ FYI: It is **16:xx** (**4pm**) in Jakarta. :sunny:  <img src="https://img.shield
 
 </details>
 
-*Last updated: 03/12/2026, 09:56:21 UTC* <img src="https://img.shields.io/badge/dynamic/json?color=informational&label=hits&query=%24.count&url=https%3A%2F%2Fapi.counterapi.dev%2Fv1%2FHans5958%2FGitHub-Readme%2Fup&style=flat-square" align="right">  
+*Last updated: 04/12/2026, 07:04:40 UTC* <img src="https://img.shields.io/badge/dynamic/json?color=informational&label=hits&query=%24.count&url=https%3A%2F%2Fapi.counterapi.dev%2Fv1%2FHans5958%2FGitHub-Readme%2Fup&style=flat-square" align="right">  
 *Commit hash:* [`6aedd95`](https://github.com/Hans5958/Hans5958/commit/6aedd952926299ffb7d67c73008fa58ae89bf2e6
 ) <a href="https://github.com/Hans5958/Hans5958/actions?query=workflow%3ABuild"><img src="https://img.shields.io/github/actions/workflow/status/Hans5958/Hans5958/Build.yml?style=flat-square" align="right" style="margin-left:0.2rem"></a>
 
