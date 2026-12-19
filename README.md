@@ -10,8 +10,8 @@
 [![Reddit: Hans5958_]](https://reddit.com/u/Hans5958_) 
 [![Lemmy: Hans5958@lemmy.world]](https://lemmy.world/u/Hans5958) 
 
-FYI: It is **23:xx** (**11pm**) in Jakarta. :crescent_moon:  <img src="https://img.shields.io/badge/dynamic/json?label=time&query=time&url=https%3A%2F%2Fwww.timeapi.io%2Fapi%2FTime%2Fcurrent%2Fzone%3FtimeZone%3DAsia%2FJakarta&style=flat-square" align="right">  
-*I'm online, but only if I'm on a weekend, or there's nothing to do tommorow morning.* <img src="https://img.shields.io/badge/dynamic/json?label=date&query=date&url=https%3A%2F%2Fwww.timeapi.io%2Fapi%2FTime%2Fcurrent%2Fzone%3FtimeZone%3DAsia%2FJakarta&style=flat-square" align="right">
+FYI: It is **07:xx** (**7am**) in Jakarta. :sunny:  <img src="https://img.shields.io/badge/dynamic/json?label=time&query=time&url=https%3A%2F%2Fwww.timeapi.io%2Fapi%2FTime%2Fcurrent%2Fzone%3FtimeZone%3DAsia%2FJakarta&style=flat-square" align="right">  
+*I will be online in a few hours or so.* <img src="https://img.shields.io/badge/dynamic/json?label=date&query=date&url=https%3A%2F%2Fwww.timeapi.io%2Fapi%2FTime%2Fcurrent%2Fzone%3FtimeZone%3DAsia%2FJakarta&style=flat-square" align="right">
 
 <details><summary><a href=https://hans5958.id/#about>Read about me:</a></summary>
 
@@ -41,8 +41,6 @@ FYI: It is **23:xx** (**11pm**) in Jakarta. :crescent_moon:  <img src="https://i
 - Created comment on issue/PR [#46](https://github.com/Hans5958/mini-htmls/issues/46) on [Hans5958/mini-htmls](https://github.com/Hans5958/mini-htmls) (2026-11-27T11:31:35Z)
 - Closed issue [#46](https://github.com/Hans5958/mini-htmls/issues/46) on [Hans5958/mini-htmls](https://github.com/Hans5958/mini-htmls) (2026-11-27T11:31:36Z)
 - Created comment on issue/PR [#45](https://github.com/Hans5958/mini-htmls/issues/45) on [Hans5958/mini-htmls](https://github.com/Hans5958/mini-htmls) (2026-11-19T09:41:55Z)
-- Closed issue [#45](https://github.com/Hans5958/mini-htmls/issues/45) on [Hans5958/mini-htmls](https://github.com/Hans5958/mini-htmls) (2026-11-18T11:03:59Z)
-- Created comment on issue/PR [#45](https://github.com/Hans5958/mini-htmls/issues/45) on [Hans5958/mini-htmls](https://github.com/Hans5958/mini-htmls) (2026-11-18T11:03:49Z)
 
 ### Activity graph (beta)
 
@@ -50,11 +48,10 @@ FYI: It is **23:xx** (**11pm**) in Jakarta. :crescent_moon:  <img src="https://i
 
 ```
                                                                                  
-█                                                                                
-█ ▄                     █          ▄  █ ▄▄                █                      
+█ ▄                     █          ▄ █  ▄▄                █                      
 ├───────────────────┼───────────────────┼───────────────────┼───────────────────┤
 18/11/2026          26/11/2026          03/12/2026          11/12/2026          Now
-11:11               00:11               13:12               03:12               
+11:11               02:11               17:12               08:12               
 ```
 
 ### lowlighter/metrics (beta)
@@ -63,7 +60,7 @@ FYI: It is **23:xx** (**11pm**) in Jakarta. :crescent_moon:  <img src="https://i
 
 </details>
 
-*Last updated: 18/12/2026, 16:42:17 UTC* <img src="https://img.shields.io/badge/dynamic/json?color=informational&label=hits&query=%24.count&url=https%3A%2F%2Fapi.counterapi.dev%2Fv1%2FHans5958%2FGitHub-Readme%2Fup&style=flat-square" align="right">  
+*Last updated: 19/12/2026, 00:16:43 UTC* <img src="https://img.shields.io/badge/dynamic/json?color=informational&label=hits&query=%24.count&url=https%3A%2F%2Fapi.counterapi.dev%2Fv1%2FHans5958%2FGitHub-Readme%2Fup&style=flat-square" align="right">  
 *Commit hash:* [`6aedd95`](https://github.com/Hans5958/Hans5958/commit/6aedd952926299ffb7d67c73008fa58ae89bf2e6
 ) <a href="https://github.com/Hans5958/Hans5958/actions?query=workflow%3ABuild"><img src="https://img.shields.io/github/actions/workflow/status/Hans5958/Hans5958/Build.yml?style=flat-square" align="right" style="margin-left:0.2rem"></a>
 
