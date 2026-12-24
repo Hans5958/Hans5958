@@ -10,8 +10,8 @@
 [![Reddit: Hans5958_]](https://reddit.com/u/Hans5958_) 
 [![Lemmy: Hans5958@lemmy.world]](https://lemmy.world/u/Hans5958) 
 
-FYI: It is **07:xx** (**7am**) in Jakarta. :sunny:  <img src="https://img.shields.io/badge/dynamic/json?label=time&query=time&url=https%3A%2F%2Fwww.timeapi.io%2Fapi%2FTime%2Fcurrent%2Fzone%3FtimeZone%3DAsia%2FJakarta&style=flat-square" align="right">  
-*I will be online in a few hours or so.* <img src="https://img.shields.io/badge/dynamic/json?label=date&query=date&url=https%3A%2F%2Fwww.timeapi.io%2Fapi%2FTime%2Fcurrent%2Fzone%3FtimeZone%3DAsia%2FJakarta&style=flat-square" align="right">
+FYI: It is **14:xx** (**2pm**) in Jakarta. :sunny:  <img src="https://img.shields.io/badge/dynamic/json?label=time&query=time&url=https%3A%2F%2Fwww.timeapi.io%2Fapi%2FTime%2Fcurrent%2Fzone%3FtimeZone%3DAsia%2FJakarta&style=flat-square" align="right">  
+*I'm online, doing stuff, and is able to respond to inquiries.* <img src="https://img.shields.io/badge/dynamic/json?label=date&query=date&url=https%3A%2F%2Fwww.timeapi.io%2Fapi%2FTime%2Fcurrent%2Fzone%3FtimeZone%3DAsia%2FJakarta&style=flat-square" align="right">
 
 <details><summary><a href=https://hans5958.id/#about>Read about me:</a></summary>
 
@@ -27,6 +27,9 @@ FYI: It is **07:xx** (**7am**) in Jakarta. :sunny:  <img src="https://img.shield
 
 ### Last ten commits
 
+- [`8f1a49a`](https://github.com/Hans5958/hans5958.github.io/commit/8f1a49a6a1ca1e88930eff481e765ccde0702d93) Fix .well-known not included 2 ([Hans5958/hans5958.github.io](https://github.com/Hans5958/hans5958.github.io), [master](https://github.com/Hans5958/hans5958.github.io/tree/master))
+- [`f2b04d8`](https://github.com/Hans5958/hans5958.github.io/commit/f2b04d873d0404100b7f8514e93bbb8afe901c1b) Add missing proofs ([Hans5958/hans5958.github.io](https://github.com/Hans5958/hans5958.github.io), [master](https://github.com/Hans5958/hans5958.github.io/tree/master))
+- [`e046f5b`](https://github.com/Hans5958/website/commit/e046f5bc4eb4c64d35598496046f0b0aacd51af0) Fix badge ([Hans5958/website](https://github.com/Hans5958/website), [master](https://github.com/Hans5958/website/tree/master))
 - [`6ce236c`](https://github.com/Hans5958/hans5958.github.io/commit/6ce236c85fc8f21e6f09e48d54e1ab0c598203fb) Adapt from mini-htmls 2 ([Hans5958/hans5958.github.io](https://github.com/Hans5958/hans5958.github.io), [master](https://github.com/Hans5958/hans5958.github.io/tree/master))
 - [`3d855a5`](https://github.com/Hans5958/website/commit/3d855a568025cb72c1c8f0e26f0c9e8552ff4679) Detach other project sites from hans5958.id ([Hans5958/website](https://github.com/Hans5958/website), [master](https://github.com/Hans5958/website/tree/master))
 - [`2140d4e`](https://github.com/Hans5958/HKBP-Guidebook/commit/2140d4e8d69203a29240e166d65c85fcb704698b) Pindah domain lagi ([Hans5958/HKBP-Guidebook](https://github.com/Hans5958/HKBP-Guidebook), [master](https://github.com/Hans5958/HKBP-Guidebook/tree/master))
@@ -54,12 +57,12 @@ FYI: It is **07:xx** (**7am**) in Jakarta. :sunny:  <img src="https://img.shield
 
 ```
                                                                                  
-                                                                     █           
-                                                                     █           
-█            ▄  █  ▄▄                  █                          █  █▄       ▄  
+                                                                    █            
+                                                                    █         █  
+█            ▄ █  ▄▄                   █                          █ █▄        █  
 ├───────────────────┼───────────────────┼───────────────────┼───────────────────┤
 27/11/2026          04/12/2026          10/12/2026          17/12/2026          Now
-11:11               02:12               17:12               08:12               
+11:11               04:12               21:12               14:12               
 ```
 
 ### lowlighter/metrics (beta)
@@ -68,7 +71,7 @@ FYI: It is **07:xx** (**7am**) in Jakarta. :sunny:  <img src="https://img.shield
 
 </details>
 
-*Last updated: 24/12/2026, 00:00:46 UTC* <img src="https://img.shields.io/badge/dynamic/json?color=informational&label=hits&query=%24.count&url=https%3A%2F%2Fapi.counterapi.dev%2Fv1%2FHans5958%2FGitHub-Readme%2Fup&style=flat-square" align="right">  
+*Last updated: 24/12/2026, 07:08:44 UTC* <img src="https://img.shields.io/badge/dynamic/json?color=informational&label=hits&query=%24.count&url=https%3A%2F%2Fapi.counterapi.dev%2Fv1%2FHans5958%2FGitHub-Readme%2Fup&style=flat-square" align="right">  
 *Commit hash:* [`6aedd95`](https://github.com/Hans5958/Hans5958/commit/6aedd952926299ffb7d67c73008fa58ae89bf2e6
 ) <a href="https://github.com/Hans5958/Hans5958/actions?query=workflow%3ABuild"><img src="https://img.shields.io/github/actions/workflow/status/Hans5958/Hans5958/Build.yml?style=flat-square" align="right" style="margin-left:0.2rem"></a>
 
