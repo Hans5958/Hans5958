@@ -10,8 +10,8 @@
 [![Reddit: Hans5958_]](https://reddit.com/u/Hans5958_) 
 [![Lemmy: Hans5958@lemmy.world]](https://lemmy.world/u/Hans5958) 
 
-FYI: It is **14:xx** (**2pm**) in Jakarta. :sunny:  <img src="https://img.shields.io/badge/dynamic/json?label=time&query=time&url=https%3A%2F%2Fwww.timeapi.io%2Fapi%2FTime%2Fcurrent%2Fzone%3FtimeZone%3DAsia%2FJakarta&style=flat-square" align="right">  
-*I'm online, doing stuff, and is able to respond to inquiries.* <img src="https://img.shields.io/badge/dynamic/json?label=date&query=date&url=https%3A%2F%2Fwww.timeapi.io%2Fapi%2FTime%2Fcurrent%2Fzone%3FtimeZone%3DAsia%2FJakarta&style=flat-square" align="right">
+FYI: It is **22:xx** (**10pm**) in Jakarta. :crescent_moon:  <img src="https://img.shields.io/badge/dynamic/json?label=time&query=time&url=https%3A%2F%2Fwww.timeapi.io%2Fapi%2FTime%2Fcurrent%2Fzone%3FtimeZone%3DAsia%2FJakarta&style=flat-square" align="right">  
+*I'm online, but only if I'm on a weekend, or there's nothing to do tommorow morning.* <img src="https://img.shields.io/badge/dynamic/json?label=date&query=date&url=https%3A%2F%2Fwww.timeapi.io%2Fapi%2FTime%2Fcurrent%2Fzone%3FtimeZone%3DAsia%2FJakarta&style=flat-square" align="right">
 
 <details><summary><a href=https://hans5958.id/#about>Read about me:</a></summary>
 
@@ -27,6 +27,8 @@ FYI: It is **14:xx** (**2pm**) in Jakarta. :sunny:  <img src="https://img.shield
 
 ### Last ten commits
 
+- [`1e42ebf`](https://github.com/Hans5958/blog/commit/1e42ebf48b144fee309d35298beaee20ee76c883) Adjust dark mode button style ([Hans5958/blog](https://github.com/Hans5958/blog), [master](https://github.com/Hans5958/blog/tree/master))
+- [`4e68767`](https://github.com/Hans5958/hans5958.github.io/commit/4e687673fe1e0a0005f4cded98a8d65e1535d337) Update GitHub Keybase proof ([Hans5958/hans5958.github.io](https://github.com/Hans5958/hans5958.github.io), [master](https://github.com/Hans5958/hans5958.github.io/tree/master))
 - [`8f1a49a`](https://github.com/Hans5958/hans5958.github.io/commit/8f1a49a6a1ca1e88930eff481e765ccde0702d93) Fix .well-known not included 2 ([Hans5958/hans5958.github.io](https://github.com/Hans5958/hans5958.github.io), [master](https://github.com/Hans5958/hans5958.github.io/tree/master))
 - [`f2b04d8`](https://github.com/Hans5958/hans5958.github.io/commit/f2b04d873d0404100b7f8514e93bbb8afe901c1b) Add missing proofs ([Hans5958/hans5958.github.io](https://github.com/Hans5958/hans5958.github.io), [master](https://github.com/Hans5958/hans5958.github.io/tree/master))
 - [`e046f5b`](https://github.com/Hans5958/website/commit/e046f5bc4eb4c64d35598496046f0b0aacd51af0) Fix badge ([Hans5958/website](https://github.com/Hans5958/website), [master](https://github.com/Hans5958/website/tree/master))
@@ -35,11 +37,10 @@ FYI: It is **14:xx** (**2pm**) in Jakarta. :sunny:  <img src="https://img.shield
 - [`2140d4e`](https://github.com/Hans5958/HKBP-Guidebook/commit/2140d4e8d69203a29240e166d65c85fcb704698b) Pindah domain lagi ([Hans5958/HKBP-Guidebook](https://github.com/Hans5958/HKBP-Guidebook), [master](https://github.com/Hans5958/HKBP-Guidebook/tree/master))
 - [`19de03b`](https://github.com/Hans5958/mini-htmls/commit/19de03bed03640660085f5b396ce478722fbfb01) Update domain again ([Hans5958/mini-htmls](https://github.com/Hans5958/mini-htmls), [master](https://github.com/Hans5958/mini-htmls/tree/master))
 - [`161642a`](https://github.com/Hans5958/mini-htmls/commit/161642ab87e723d54275af1d448ac1c590c6d1a7) Update domain again ([Hans5958/mini-htmls](https://github.com/Hans5958/mini-htmls), [master](https://github.com/Hans5958/mini-htmls/tree/master))
-- [`014c7e4`](https://github.com/Hans5958/hans5958.github.io/commit/014c7e458e7c23fb5d0b545cd2dd2ebee47a98ea) Adapt from mini-htmls ([Hans5958/hans5958.github.io](https://github.com/Hans5958/hans5958.github.io), [master](https://github.com/Hans5958/hans5958.github.io/tree/master))
-- [`a8fe00b`](https://github.com/Hans5958/vocadb/commit/a8fe00b5f1d596a3442d9528b076388807c7eb36) Update default background credit for Snow Miku theme ([Hans5958/vocadb](https://github.com/Hans5958/vocadb), [patch-1](https://github.com/Hans5958/vocadb/tree/patch-1))
 
 ### Last ten events
 
+- Created branch `HEAD` on [Hans5958/hans5958.github.io](https://github.com/Hans5958/hans5958.github.io) (2026-12-23T11:45:38Z)
 - Created comment on issue/PR [#47](https://github.com/Hans5958/mini-htmls/issues/47) on [Hans5958/mini-htmls](https://github.com/Hans5958/mini-htmls) (2026-12-23T11:57:35Z)
 - Created comment on issue/PR [#47](https://github.com/Hans5958/mini-htmls/issues/47) on [Hans5958/mini-htmls](https://github.com/Hans5958/mini-htmls) (2026-12-20T12:29:17Z)
 - Labeled issue [#47](https://github.com/Hans5958/mini-htmls/issues/47) on [Hans5958/mini-htmls](https://github.com/Hans5958/mini-htmls) (2026-12-19T10:33:58Z)
@@ -49,7 +50,6 @@ FYI: It is **14:xx** (**2pm**) in Jakarta. :sunny:  <img src="https://img.shield
 - Merged pull request [#2228](https://github.com/VocaDB/vocadb/issues/2228) on [VocaDB/vocadb](https://github.com/VocaDB/vocadb) (2026-12-04T00:20:41Z)
 - Opened pull request [#2228](https://github.com/VocaDB/vocadb/issues/2228) on [VocaDB/vocadb](https://github.com/VocaDB/vocadb) (2026-12-02T15:56:27Z)
 - Merged pull request [#2211](https://github.com/VocaDB/vocadb/issues/2211) on [VocaDB/vocadb](https://github.com/VocaDB/vocadb) (2026-12-01T20:05:04Z)
-- Created comment on issue/PR [#46](https://github.com/Hans5958/mini-htmls/issues/46) on [Hans5958/mini-htmls](https://github.com/Hans5958/mini-htmls) (2026-11-27T11:31:35Z)
 
 ### Activity graph (beta)
 
@@ -57,12 +57,13 @@ FYI: It is **14:xx** (**2pm**) in Jakarta. :sunny:  <img src="https://img.shield
 
 ```
                                                                                  
-                                                                    █            
-                                                                    █         █  
-█            ▄ █  ▄▄                   █                          █ █▄        █  
+                                                                             ▄   
+                                                                   █         █   
+                                                                   █         █   
+█            ▄ █  ▄▄                  █                          █ █▄        █   
 ├───────────────────┼───────────────────┼───────────────────┼───────────────────┤
-27/11/2026          04/12/2026          10/12/2026          17/12/2026          Now
-11:11               04:12               21:12               14:12               
+27/11/2026          04/12/2026          11/12/2026          17/12/2026          Now
+11:11               06:12               01:12               20:12               
 ```
 
 ### lowlighter/metrics (beta)
@@ -71,7 +72,7 @@ FYI: It is **14:xx** (**2pm**) in Jakarta. :sunny:  <img src="https://img.shield
 
 </details>
 
-*Last updated: 24/12/2026, 07:08:44 UTC* <img src="https://img.shields.io/badge/dynamic/json?color=informational&label=hits&query=%24.count&url=https%3A%2F%2Fapi.counterapi.dev%2Fv1%2FHans5958%2FGitHub-Readme%2Fup&style=flat-square" align="right">  
+*Last updated: 24/12/2026, 15:30:14 UTC* <img src="https://img.shields.io/badge/dynamic/json?color=informational&label=hits&query=%24.count&url=https%3A%2F%2Fapi.counterapi.dev%2Fv1%2FHans5958%2FGitHub-Readme%2Fup&style=flat-square" align="right">  
 *Commit hash:* [`6aedd95`](https://github.com/Hans5958/Hans5958/commit/6aedd952926299ffb7d67c73008fa58ae89bf2e6
 ) <a href="https://github.com/Hans5958/Hans5958/actions?query=workflow%3ABuild"><img src="https://img.shields.io/github/actions/workflow/status/Hans5958/Hans5958/Build.yml?style=flat-square" align="right" style="margin-left:0.2rem"></a>
 
